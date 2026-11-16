@@ -293,6 +293,80 @@
     "OK diesel: 2 novo(s); última ref 2026-11-07",
     "OK sm_cestas: 0 novo(s) calculado(s)"
    ]
+  },
+  {
+   "data": "2026-11-16",
+   "inicio": "2026-11-16T20:50:40+00:00",
+   "novos": 40,
+   "log": [
+    "INÍCIO coleta 2026-11-16T20:50:40+00:00",
+    "OK dolar: 5 novo(s); última ref 2026-11-16",
+    "OK euro: 5 novo(s); última ref 2026-11-16",
+    "OK selic: 0 novo(s); última ref 2026-11-02",
+    "OK ipca_m: 1 novo(s); última ref 2026-10-01",
+    "OK ipca_12: 1 novo(s); última ref 2026-10-01",
+    "REVISÃO dbgg 2025-07-01: fonte publicou 77.17 (série mantém 77.18)",
+    "REVISÃO dbgg 2026-01-01: fonte publicou 78.69 (série mantém 78.7)",
+    "REVISÃO dbgg 2026-02-01: fonte publicou 79.12 (série mantém 79.13)",
+    "REVISÃO dbgg 2026-04-01: fonte publicou 80.1 (série mantém 80.09)",
+    "REVISÃO dbgg 2026-08-01: fonte publicou 82.93 (série mantém 82.87)",
+    "REVISÃO dbgg 2026-09-01: fonte publicou 82.95 (série mantém 82.93)",
+    "OK dbgg: 0 novo(s); última ref 2026-09-01",
+    "REVISÃO dlsp 2025-10-01: fonte publicou 64.69 (série mantém 64.68)",
+    "REVISÃO dlsp 2026-05-01: fonte publicou 67.89 (série mantém 67.88)",
+    "REVISÃO dlsp 2026-08-01: fonte publicou 69.32 (série mantém 69.27)",
+    "REVISÃO dlsp 2026-09-01: fonte publicou 70.0 (série mantém 69.98)",
+    "OK dlsp: 0 novo(s); última ref 2026-09-01",
+    "OK primario: 0 novo(s); última ref 2026-09-01",
+    "REVISÃO ibcbr 2025-02-01: fonte publicou 108.549 (série mantém 108.57481)",
+    "REVISÃO ibcbr 2025-03-01: fonte publicou 109.98458 (série mantém 110.03087)",
+    "REVISÃO ibcbr 2025-04-01: fonte publicou 109.47447 (série mantém 109.51799)",
+    "REVISÃO ibcbr 2025-05-01: fonte publicou 108.84792 (série mantém 108.88849)",
+    "REVISÃO ibcbr 2025-06-01: fonte publicou 108.73331 (série mantém 108.82565)",
+    "REVISÃO ibcbr 2025-07-01: fonte publicou 108.50375 (série mantém 108.60295)",
+    "REVISÃO ibcbr 2025-08-01: fonte publicou 108.79715 (série mantém 108.84223)",
+    "REVISÃO ibcbr 2025-09-01: fonte publicou 108.83935 (série mantém 108.7154)",
+    "REVISÃO ibcbr 2025-10-01: fonte publicou 108.80648 (série mantém 108.73877)",
+    "REVISÃO ibcbr 2025-11-01: fonte publicou 109.30706 (série mantém 109.25356)",
+    "REVISÃO ibcbr 2025-12-01: fonte publicou 109.5148 (série mantém 109.47578)",
+    "REVISÃO ibcbr 2026-01-01: fonte publicou 110.205 (série mantém 110.15169)",
+    "REVISÃO ibcbr 2026-02-01: fonte publicou 110.85559 (série mantém 110.82485)",
+    "REVISÃO ibcbr 2026-03-01: fonte publicou 110.64977 (série mantém 110.65755)",
+    "REVISÃO ibcbr 2026-04-01: fonte publicou 111.01392 (série mantém 111.04254)",
+    "REVISÃO ibcbr 2026-05-01: fonte publicou 111.27562 (série mantém 111.25061)",
+    "REVISÃO ibcbr 2026-06-01: fonte publicou 110.31795 (série mantém 110.37352)",
+    "REVISÃO ibcbr 2026-07-01: fonte publicou 109.91887 (série mantém 110.03188)",
+    "REVISÃO ibcbr 2026-08-01: fonte publicou 110.04903 (série mantém 110.40624)",
+    "OK ibcbr: 1 novo(s); última ref 2026-09-01",
+    "OK salario_min: 0 novo(s); última ref 2026-11-01",
+    "OK focus_ipca: 5 novo(s); última ref 2026-11-13",
+    "OK focus_selic: 5 novo(s); última ref 2026-11-13",
+    "OK focus_pib: 5 novo(s); última ref 2026-11-13",
+    "OK desocup: 0 novo(s); última ref 2026-09-01",
+    "OK ocup: 0 novo(s); última ref 2026-09-01",
+    "OK informal: 0 novo(s); última ref 2026-06-01",
+    "OK renda_real: 0 novo(s); última ref 2026-09-01",
+    "OK pib_tri: 0 novo(s); última ref 2026-06-01",
+    "OK gini: 0 novo(s); última ref 2025-12-01",
+    "OK inseg_grave: 0 novo(s); última ref 2024-12-01",
+    "OK pobreza: 0 novo(s); última ref 2024-12-01",
+    "OK ext_pobreza: 0 novo(s); última ref 2024-12-01",
+    "OK cesta_sp: 1 novo(s); última ref 2026-10-01",
+    "OK caged: 0 novo(s); última ref 2026-09-01",
+    "REVISÃO dpf 2026-04-01: fonte publicou 8.798259629292586 (série mantém 8.79825962929259)",
+    "REVISÃO dpf 2026-05-01: fonte publicou 9.03265551704566 (série mantém 9.032655517045667)",
+    "REVISÃO dpf 2026-06-01: fonte publicou 9.268392367515148 (série mantém 9.268392367515133)",
+    "REVISÃO dpf 2026-07-01: fonte publicou 9.288780271377593 (série mantém 9.288780271377592)",
+    "REVISÃO dpf 2026-08-01: fonte publicou 9.292734408373693 (série mantém 9.292734408373688)",
+    "OK dpf: 1 novo(s); última ref 2026-09-01",
+    "OK arrecadacao: 0 novo(s); última ref 2026-07-01",
+    "OK desmat_deter: 1 novo(s); última ref 2026-10-01",
+    "OK ibovespa: 5 novo(s); última ref 2026-11-13",
+    "OK gasolina: 1 novo(s); última ref 2026-11-14",
+    "OK etanol: 1 novo(s); última ref 2026-11-14",
+    "OK diesel: 1 novo(s); última ref 2026-11-14",
+    "OK sm_cestas: 1 novo(s) calculado(s)"
+   ]
   }
  ],
  "indicadores": {
@@ -3865,6 +3939,41 @@
      "ref": "2026-11-09",
      "valor": 5.5146,
      "coleta": "2026-11-09",
+     "fonte": "Banco Central do Brasil (SGS)",
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json"
+    },
+    {
+     "ref": "2026-11-10",
+     "valor": 5.584,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (SGS)",
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json"
+    },
+    {
+     "ref": "2026-11-11",
+     "valor": 5.5606,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (SGS)",
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json"
+    },
+    {
+     "ref": "2026-11-12",
+     "valor": 5.6143,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (SGS)",
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json"
+    },
+    {
+     "ref": "2026-11-13",
+     "valor": 5.6518,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (SGS)",
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json"
+    },
+    {
+     "ref": "2026-11-16",
+     "valor": 5.7324,
+     "coleta": "2026-11-16",
      "fonte": "Banco Central do Brasil (SGS)",
      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json"
     }
@@ -7449,6 +7558,41 @@
      "ref": "2026-11-09",
      "valor": 6.1741,
      "coleta": "2026-11-09",
+     "fonte": "Banco Central do Brasil (SGS)",
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21619/dados/ultimos/20?formato=json"
+    },
+    {
+     "ref": "2026-11-10",
+     "valor": 6.2317,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (SGS)",
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21619/dados/ultimos/20?formato=json"
+    },
+    {
+     "ref": "2026-11-11",
+     "valor": 6.1706,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (SGS)",
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21619/dados/ultimos/20?formato=json"
+    },
+    {
+     "ref": "2026-11-12",
+     "valor": 6.2133,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (SGS)",
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21619/dados/ultimos/20?formato=json"
+    },
+    {
+     "ref": "2026-11-13",
+     "valor": 6.2334,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (SGS)",
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21619/dados/ultimos/20?formato=json"
+    },
+    {
+     "ref": "2026-11-16",
+     "valor": 6.3102,
+     "coleta": "2026-11-16",
      "fonte": "Banco Central do Brasil (SGS)",
      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21619/dados/ultimos/20?formato=json"
     }
@@ -12813,6 +12957,13 @@
      "coleta": "2026-10-27",
      "fonte": "Banco Central do Brasil (SGS)",
      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=27/10/2024&dataFinal=27/10/2026"
+    },
+    {
+     "ref": "2026-10-01",
+     "valor": 0.14,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (SGS)",
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/20?formato=json"
     }
    ],
    "nome": "IPCA mensal",
@@ -13002,6 +13153,13 @@
      "coleta": "2026-10-27",
      "fonte": "Banco Central do Brasil (SGS)",
      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=27/10/2024&dataFinal=27/10/2026"
+    },
+    {
+     "ref": "2026-10-01",
+     "valor": 4.63,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (SGS)",
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/20?formato=json"
     }
    ],
    "nome": "IPCA acumulado 12 meses",
@@ -13751,6 +13909,13 @@
      "coleta": "2026-10-27",
      "fonte": "Banco Central do Brasil (SGS)",
      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=27/10/2024&dataFinal=27/10/2026"
+    },
+    {
+     "ref": "2026-09-01",
+     "valor": 109.77734,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (SGS)",
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
     }
    ],
    "nome": "IBC-Br dessazonalizado",
@@ -14527,6 +14692,46 @@
      "fonte": "Banco Central do Brasil (Focus, API Olinda)",
      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27IPCA%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
      "alvo": "2027"
+    },
+    {
+     "ref": "2026-11-09",
+     "valor": 4.9405,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (Focus, API Olinda)",
+     "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27IPCA%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
+     "alvo": "2027"
+    },
+    {
+     "ref": "2026-11-10",
+     "valor": 4.9374,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (Focus, API Olinda)",
+     "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27IPCA%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
+     "alvo": "2027"
+    },
+    {
+     "ref": "2026-11-11",
+     "valor": 4.9436,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (Focus, API Olinda)",
+     "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27IPCA%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
+     "alvo": "2027"
+    },
+    {
+     "ref": "2026-11-12",
+     "valor": 4.9562,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (Focus, API Olinda)",
+     "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27IPCA%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
+     "alvo": "2027"
+    },
+    {
+     "ref": "2026-11-13",
+     "valor": 5.0,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (Focus, API Olinda)",
+     "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27IPCA%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
+     "alvo": "2027"
     }
    ],
    "nome": "IPCA esperado (ano seguinte)",
@@ -15100,6 +15305,46 @@
      "fonte": "Banco Central do Brasil (Focus, API Olinda)",
      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27Selic%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
      "alvo": "2027"
+    },
+    {
+     "ref": "2026-11-09",
+     "valor": 12.5,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (Focus, API Olinda)",
+     "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27Selic%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
+     "alvo": "2027"
+    },
+    {
+     "ref": "2026-11-10",
+     "valor": 12.5,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (Focus, API Olinda)",
+     "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27Selic%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
+     "alvo": "2027"
+    },
+    {
+     "ref": "2026-11-11",
+     "valor": 12.5,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (Focus, API Olinda)",
+     "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27Selic%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
+     "alvo": "2027"
+    },
+    {
+     "ref": "2026-11-12",
+     "valor": 12.5,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (Focus, API Olinda)",
+     "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27Selic%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
+     "alvo": "2027"
+    },
+    {
+     "ref": "2026-11-13",
+     "valor": 12.75,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (Focus, API Olinda)",
+     "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27Selic%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
+     "alvo": "2027"
     }
    ],
    "nome": "Selic esperada (ano seguinte)",
@@ -15670,6 +15915,46 @@
      "ref": "2026-11-06",
      "valor": 1.1513,
      "coleta": "2026-11-09",
+     "fonte": "Banco Central do Brasil (Focus, API Olinda)",
+     "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27PIB%20Total%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
+     "alvo": "2027"
+    },
+    {
+     "ref": "2026-11-09",
+     "valor": 1.1369,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (Focus, API Olinda)",
+     "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27PIB%20Total%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
+     "alvo": "2027"
+    },
+    {
+     "ref": "2026-11-10",
+     "valor": 1.1237,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (Focus, API Olinda)",
+     "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27PIB%20Total%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
+     "alvo": "2027"
+    },
+    {
+     "ref": "2026-11-11",
+     "valor": 1.1237,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (Focus, API Olinda)",
+     "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27PIB%20Total%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
+     "alvo": "2027"
+    },
+    {
+     "ref": "2026-11-12",
+     "valor": 1.1123,
+     "coleta": "2026-11-16",
+     "fonte": "Banco Central do Brasil (Focus, API Olinda)",
+     "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27PIB%20Total%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
+     "alvo": "2027"
+    },
+    {
+     "ref": "2026-11-13",
+     "valor": 1.0224,
+     "coleta": "2026-11-16",
      "fonte": "Banco Central do Brasil (Focus, API Olinda)",
      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=10&$filter=Indicador%20eq%20%27PIB%20Total%27%20and%20DataReferencia%20eq%20%272027%27%20and%20baseCalculo%20eq%200&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,baseCalculo",
      "alvo": "2027"
@@ -17227,6 +17512,13 @@
      "coleta": "2026-10-28",
      "fonte": "DIEESE/Conab (Pesquisa Nacional da Cesta Básica)",
      "url": "https://www.dieese.org.br/analisecestabasica/2026/202609cestabasica.pdf"
+    },
+    {
+     "ref": "2026-10-01",
+     "valor": 951.37,
+     "coleta": "2026-11-16",
+     "fonte": "DIEESE/Conab (Pesquisa Nacional da Cesta Básica)",
+     "url": "https://www.dieese.org.br/analisecestabasica/2026/202610cestabasica.pdf"
     }
    ],
    "nome": "Cesta básica São Paulo",
@@ -17431,6 +17723,14 @@
      "coleta": "2026-10-28",
      "fonte": "Calculado: BCB SGS 1619 / DIEESE cesta SP",
      "url": "https://www.dieese.org.br/analisecestabasica/2026/202609cestabasica.pdf",
+     "origem": "calculado"
+    },
+    {
+     "ref": "2026-10-01",
+     "valor": 1.7038586459526788,
+     "coleta": "2026-11-16",
+     "fonte": "Calculado: BCB SGS 1619 / DIEESE cesta SP",
+     "url": "https://www.dieese.org.br/analisecestabasica/2026/202610cestabasica.pdf",
      "origem": "calculado"
     }
    ],
@@ -17808,6 +18108,13 @@
      "ref": "2026-08-01",
      "valor": 9.292734408373688,
      "coleta": "2026-10-28",
+     "fonte": "Tesouro Nacional (Tesouro Transparente/CKAN)",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/0998f610-bc25-4ce3-b32c-a873447500c2/resource/b6280ed3-ef7e-4569-954a-bded97c2c8a1/download/estoquedpf.csv"
+    },
+    {
+     "ref": "2026-09-01",
+     "valor": 9.382953951681584,
+     "coleta": "2026-11-16",
      "fonte": "Tesouro Nacional (Tesouro Transparente/CKAN)",
      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/0998f610-bc25-4ce3-b32c-a873447500c2/resource/b6280ed3-ef7e-4569-954a-bded97c2c8a1/download/estoquedpf.csv"
     }
@@ -18188,6 +18495,13 @@
      "coleta": "2026-10-28",
      "fonte": "INPE (DETER, TerraBrasilis)",
      "url": "https://terrabrasilis.dpi.inpe.br/geoserver/deter-amz/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=deter-amz:deter_amz&outputFormat=csv&propertyName=classname,view_date,areamunkm&CQL_FILTER=view_date%20%3E%3D%20%272026-09-01%27%20AND%20view_date%20%3C%20%272026-10-01%27%20AND%20classname%20IN%20%28%27DESMATAMENTO_CR%27%2C%27DESMATAMENTO_VEG%27%2C%27MINERACAO%27%29"
+    },
+    {
+     "ref": "2026-10-01",
+     "valor": 375.1521,
+     "coleta": "2026-11-16",
+     "fonte": "INPE (DETER, TerraBrasilis)",
+     "url": "https://terrabrasilis.dpi.inpe.br/geoserver/deter-amz/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=deter-amz:deter_amz&outputFormat=csv&propertyName=classname,view_date,areamunkm&CQL_FILTER=view_date%20%3E%3D%20%272026-10-01%27%20AND%20view_date%20%3C%20%272026-11-01%27%20AND%20classname%20IN%20%28%27DESMATAMENTO_CR%27%2C%27DESMATAMENTO_VEG%27%2C%27MINERACAO%27%29"
     }
    ],
    "nome": "Avisos de desmatamento na Amazônia (DETER)",
@@ -23200,6 +23514,41 @@
      "coleta": "2026-11-09",
      "fonte": "B3 (Estatísticas de Índices)",
      "url": "https://sistemaswebb3-listados.b3.com.br/indexStatisticsProxy/IndexCall/GetPortfolioDay/eyJpbmRleCI6IklCT1YiLCJsYW5ndWFnZSI6InB0LWJyIiwieWVhciI6IjIwMjYifQ=="
+    },
+    {
+     "ref": "2026-11-09",
+     "valor": 172236.05,
+     "coleta": "2026-11-16",
+     "fonte": "B3 (Estatísticas de Índices)",
+     "url": "https://sistemaswebb3-listados.b3.com.br/indexStatisticsProxy/IndexCall/GetPortfolioDay/eyJpbmRleCI6IklCT1YiLCJsYW5ndWFnZSI6InB0LWJyIiwieWVhciI6IjIwMjYifQ=="
+    },
+    {
+     "ref": "2026-11-10",
+     "valor": 171336.99,
+     "coleta": "2026-11-16",
+     "fonte": "B3 (Estatísticas de Índices)",
+     "url": "https://sistemaswebb3-listados.b3.com.br/indexStatisticsProxy/IndexCall/GetPortfolioDay/eyJpbmRleCI6IklCT1YiLCJsYW5ndWFnZSI6InB0LWJyIiwieWVhciI6IjIwMjYifQ=="
+    },
+    {
+     "ref": "2026-11-11",
+     "valor": 172060.43,
+     "coleta": "2026-11-16",
+     "fonte": "B3 (Estatísticas de Índices)",
+     "url": "https://sistemaswebb3-listados.b3.com.br/indexStatisticsProxy/IndexCall/GetPortfolioDay/eyJpbmRleCI6IklCT1YiLCJsYW5ndWFnZSI6InB0LWJyIiwieWVhciI6IjIwMjYifQ=="
+    },
+    {
+     "ref": "2026-11-12",
+     "valor": 171324.31,
+     "coleta": "2026-11-16",
+     "fonte": "B3 (Estatísticas de Índices)",
+     "url": "https://sistemaswebb3-listados.b3.com.br/indexStatisticsProxy/IndexCall/GetPortfolioDay/eyJpbmRleCI6IklCT1YiLCJsYW5ndWFnZSI6InB0LWJyIiwieWVhciI6IjIwMjYifQ=="
+    },
+    {
+     "ref": "2026-11-13",
+     "valor": 172457.76,
+     "coleta": "2026-11-16",
+     "fonte": "B3 (Estatísticas de Índices)",
+     "url": "https://sistemaswebb3-listados.b3.com.br/indexStatisticsProxy/IndexCall/GetPortfolioDay/eyJpbmRleCI6IklCT1YiLCJsYW5ndWFnZSI6InB0LWJyIiwieWVhciI6IjIwMjYifQ=="
     }
    ],
    "nome": "Ibovespa (fechamento)",
@@ -23982,6 +24331,13 @@
      "ref": "2026-11-07",
      "valor": 6.47,
      "coleta": "2026-11-09",
+     "fonte": "ANP (Levantamento de Preços de Combustíveis)",
+     "url": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/semanal-brasil-desde-2013.xlsx"
+    },
+    {
+     "ref": "2026-11-14",
+     "valor": 6.48,
+     "coleta": "2026-11-16",
      "fonte": "ANP (Levantamento de Preços de Combustíveis)",
      "url": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/semanal-brasil-desde-2013.xlsx"
     }
@@ -24768,6 +25124,13 @@
      "coleta": "2026-11-09",
      "fonte": "ANP (Levantamento de Preços de Combustíveis)",
      "url": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/semanal-brasil-desde-2013.xlsx"
+    },
+    {
+     "ref": "2026-11-14",
+     "valor": 4.25,
+     "coleta": "2026-11-16",
+     "fonte": "ANP (Levantamento de Preços de Combustíveis)",
+     "url": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/semanal-brasil-desde-2013.xlsx"
     }
    ],
    "nome": "Etanol hidratado (preço médio)",
@@ -25552,6 +25915,13 @@
      "coleta": "2026-11-09",
      "fonte": "ANP (Levantamento de Preços de Combustíveis)",
      "url": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/semanal-brasil-desde-2013.xlsx"
+    },
+    {
+     "ref": "2026-11-14",
+     "valor": 7.29,
+     "coleta": "2026-11-16",
+     "fonte": "ANP (Levantamento de Preços de Combustíveis)",
+     "url": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/semanal-brasil-desde-2013.xlsx"
     }
    ],
    "nome": "Óleo diesel S10 (preço médio)",
@@ -25761,6 +26131,278 @@
    "valor_novo": 48238272.0,
    "coleta": "2026-11-09",
    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "dbgg",
+   "ref": "2025-07-01",
+   "valor_original": 77.18,
+   "valor_novo": 77.17,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "dbgg",
+   "ref": "2026-01-01",
+   "valor_original": 78.7,
+   "valor_novo": 78.69,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "dbgg",
+   "ref": "2026-02-01",
+   "valor_original": 79.13,
+   "valor_novo": 79.12,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "dbgg",
+   "ref": "2026-04-01",
+   "valor_original": 80.09,
+   "valor_novo": 80.1,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "dbgg",
+   "ref": "2026-08-01",
+   "valor_original": 82.87,
+   "valor_novo": 82.93,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "dbgg",
+   "ref": "2026-09-01",
+   "valor_original": 82.93,
+   "valor_novo": 82.95,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "dlsp",
+   "ref": "2025-10-01",
+   "valor_original": 64.68,
+   "valor_novo": 64.69,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "dlsp",
+   "ref": "2026-05-01",
+   "valor_original": 67.88,
+   "valor_novo": 67.89,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "dlsp",
+   "ref": "2026-08-01",
+   "valor_original": 69.27,
+   "valor_novo": 69.32,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "dlsp",
+   "ref": "2026-09-01",
+   "valor_original": 69.98,
+   "valor_novo": 70.0,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2025-02-01",
+   "valor_original": 108.57481,
+   "valor_novo": 108.549,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2025-03-01",
+   "valor_original": 110.03087,
+   "valor_novo": 109.98458,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2025-04-01",
+   "valor_original": 109.51799,
+   "valor_novo": 109.47447,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2025-05-01",
+   "valor_original": 108.88849,
+   "valor_novo": 108.84792,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2025-06-01",
+   "valor_original": 108.82565,
+   "valor_novo": 108.73331,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2025-07-01",
+   "valor_original": 108.60295,
+   "valor_novo": 108.50375,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2025-08-01",
+   "valor_original": 108.84223,
+   "valor_novo": 108.79715,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2025-09-01",
+   "valor_original": 108.7154,
+   "valor_novo": 108.83935,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2025-10-01",
+   "valor_original": 108.73877,
+   "valor_novo": 108.80648,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2025-11-01",
+   "valor_original": 109.25356,
+   "valor_novo": 109.30706,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2025-12-01",
+   "valor_original": 109.47578,
+   "valor_novo": 109.5148,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2026-01-01",
+   "valor_original": 110.15169,
+   "valor_novo": 110.205,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2026-02-01",
+   "valor_original": 110.82485,
+   "valor_novo": 110.85559,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2026-03-01",
+   "valor_original": 110.65755,
+   "valor_novo": 110.64977,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2026-04-01",
+   "valor_original": 111.04254,
+   "valor_novo": 111.01392,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2026-05-01",
+   "valor_original": 111.25061,
+   "valor_novo": 111.27562,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2026-06-01",
+   "valor_original": 110.37352,
+   "valor_novo": 110.31795,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2026-07-01",
+   "valor_original": 110.03188,
+   "valor_novo": 109.91887,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "ibcbr",
+   "ref": "2026-08-01",
+   "valor_original": 110.40624,
+   "valor_novo": 110.04903,
+   "coleta": "2026-11-16",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/20?formato=json"
+  },
+  {
+   "id": "dpf",
+   "ref": "2026-04-01",
+   "valor_original": 8.79825962929259,
+   "valor_novo": 8.798259629292586,
+   "coleta": "2026-11-16",
+   "url": "https://www.tesourotransparente.gov.br/ckan/dataset/0998f610-bc25-4ce3-b32c-a873447500c2/resource/b6280ed3-ef7e-4569-954a-bded97c2c8a1/download/estoquedpf.csv"
+  },
+  {
+   "id": "dpf",
+   "ref": "2026-05-01",
+   "valor_original": 9.032655517045667,
+   "valor_novo": 9.03265551704566,
+   "coleta": "2026-11-16",
+   "url": "https://www.tesourotransparente.gov.br/ckan/dataset/0998f610-bc25-4ce3-b32c-a873447500c2/resource/b6280ed3-ef7e-4569-954a-bded97c2c8a1/download/estoquedpf.csv"
+  },
+  {
+   "id": "dpf",
+   "ref": "2026-06-01",
+   "valor_original": 9.268392367515133,
+   "valor_novo": 9.268392367515148,
+   "coleta": "2026-11-16",
+   "url": "https://www.tesourotransparente.gov.br/ckan/dataset/0998f610-bc25-4ce3-b32c-a873447500c2/resource/b6280ed3-ef7e-4569-954a-bded97c2c8a1/download/estoquedpf.csv"
+  },
+  {
+   "id": "dpf",
+   "ref": "2026-07-01",
+   "valor_original": 9.288780271377592,
+   "valor_novo": 9.288780271377593,
+   "coleta": "2026-11-16",
+   "url": "https://www.tesourotransparente.gov.br/ckan/dataset/0998f610-bc25-4ce3-b32c-a873447500c2/resource/b6280ed3-ef7e-4569-954a-bded97c2c8a1/download/estoquedpf.csv"
+  },
+  {
+   "id": "dpf",
+   "ref": "2026-08-01",
+   "valor_original": 9.292734408373688,
+   "valor_novo": 9.292734408373693,
+   "coleta": "2026-11-16",
+   "url": "https://www.tesourotransparente.gov.br/ckan/dataset/0998f610-bc25-4ce3-b32c-a873447500c2/resource/b6280ed3-ef7e-4569-954a-bded97c2c8a1/download/estoquedpf.csv"
   }
  ],
  "baseline_selos": {
