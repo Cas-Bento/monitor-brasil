@@ -2,40 +2,40 @@
  "indicadores": {
   "dolar": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
-   "ultimo_dado_novo": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
+   "ultimo_dado_novo": "2026-12-07",
    "fonte": "Banco Central do Brasil (SGS)",
    "ativo": true,
    "ultimo_erro": null,
-   "ultima_ref": "2026-11-30",
+   "ultima_ref": "2026-12-07",
    "atrasado": false,
    "status": "verde"
   },
   "euro": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
-   "ultimo_dado_novo": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
+   "ultimo_dado_novo": "2026-12-07",
    "fonte": "Banco Central do Brasil (SGS)",
    "ativo": true,
    "ultimo_erro": null,
-   "ultima_ref": "2026-11-30",
+   "ultima_ref": "2026-12-07",
    "atrasado": false,
    "status": "verde"
   },
   "selic": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
-   "ultimo_dado_novo": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
+   "ultimo_dado_novo": "2026-12-07",
    "fonte": "Banco Central do Brasil (SGS)",
    "ativo": true,
    "ultimo_erro": null,
-   "ultima_ref": "2026-11-30",
+   "ultima_ref": "2026-12-07",
    "atrasado": false,
    "status": "verde"
   },
   "ipca_m": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-11-16",
    "fonte": "Banco Central do Brasil (SGS)",
    "ativo": true,
@@ -46,7 +46,7 @@
   },
   "ipca_12": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-11-16",
    "fonte": "Banco Central do Brasil (SGS)",
    "ativo": true,
@@ -57,7 +57,7 @@
   },
   "dbgg": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-11-30",
    "fonte": "Banco Central do Brasil (SGS)",
    "ativo": true,
@@ -68,7 +68,7 @@
   },
   "dlsp": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-11-30",
    "fonte": "Banco Central do Brasil (SGS)",
    "ativo": true,
@@ -79,7 +79,7 @@
   },
   "primario": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-11-30",
    "fonte": "Banco Central do Brasil (SGS)",
    "ativo": true,
@@ -90,7 +90,7 @@
   },
   "ibcbr": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-11-16",
    "fonte": "Banco Central do Brasil (SGS)",
    "ativo": true,
@@ -101,51 +101,51 @@
   },
   "salario_min": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
-   "ultimo_dado_novo": "2026-11-02",
+   "ultima_coleta_ok": "2026-12-07",
+   "ultimo_dado_novo": "2026-12-07",
    "fonte": "Banco Central do Brasil (SGS)",
    "ativo": true,
    "ultimo_erro": null,
-   "ultima_ref": "2026-11-01",
+   "ultima_ref": "2026-12-01",
    "atrasado": false,
    "status": "verde"
   },
   "focus_ipca": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
-   "ultimo_dado_novo": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
+   "ultimo_dado_novo": "2026-12-07",
    "fonte": "Banco Central do Brasil (Focus, API Olinda)",
    "ativo": true,
    "ultimo_erro": null,
-   "ultima_ref": "2026-11-27",
+   "ultima_ref": "2026-12-04",
    "atrasado": false,
    "status": "verde"
   },
   "focus_selic": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
-   "ultimo_dado_novo": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
+   "ultimo_dado_novo": "2026-12-07",
    "fonte": "Banco Central do Brasil (Focus, API Olinda)",
    "ativo": true,
    "ultimo_erro": null,
-   "ultima_ref": "2026-11-27",
+   "ultima_ref": "2026-12-04",
    "atrasado": false,
    "status": "verde"
   },
   "focus_pib": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
-   "ultimo_dado_novo": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
+   "ultimo_dado_novo": "2026-12-07",
    "fonte": "Banco Central do Brasil (Focus, API Olinda)",
    "ativo": true,
    "ultimo_erro": null,
-   "ultima_ref": "2026-11-27",
+   "ultima_ref": "2026-12-04",
    "atrasado": false,
    "status": "verde"
   },
   "desocup": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-11-30",
    "fonte": "IBGE (SIDRA)",
    "ativo": true,
@@ -156,7 +156,7 @@
   },
   "ocup": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-11-30",
    "fonte": "IBGE (SIDRA)",
    "ativo": true,
@@ -167,7 +167,7 @@
   },
   "informal": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-11-23",
    "fonte": "IBGE (SIDRA)",
    "ativo": true,
@@ -178,7 +178,7 @@
   },
   "renda_real": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-11-30",
    "fonte": "IBGE (SIDRA)",
    "ativo": true,
@@ -189,18 +189,18 @@
   },
   "pib_tri": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
-   "ultimo_dado_novo": "2026-10-27",
+   "ultima_coleta_ok": "2026-12-07",
+   "ultimo_dado_novo": "2026-12-07",
    "fonte": "IBGE (SIDRA)",
    "ativo": true,
    "ultimo_erro": null,
-   "ultima_ref": "2026-06-01",
+   "ultima_ref": "2026-09-01",
    "atrasado": false,
    "status": "verde"
   },
   "gini": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-10-27",
    "fonte": "IBGE (SIDRA)",
    "ativo": true,
@@ -211,7 +211,7 @@
   },
   "inseg_grave": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-10-28",
    "fonte": "IBGE (SIDRA)",
    "ativo": true,
@@ -222,7 +222,7 @@
   },
   "pobreza": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-10-28",
    "fonte": "IBGE (SIDRA)",
    "ativo": true,
@@ -233,7 +233,7 @@
   },
   "ext_pobreza": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-10-28",
    "fonte": "IBGE (SIDRA)",
    "ativo": true,
@@ -244,7 +244,7 @@
   },
   "cesta_sp": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-11-16",
    "fonte": "DIEESE/Conab (Pesquisa Nacional da Cesta Básica)",
    "ativo": true,
@@ -255,7 +255,7 @@
   },
   "caged": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-11-30",
    "fonte": "Banco Central do Brasil (SGS)",
    "ativo": true,
@@ -266,18 +266,18 @@
   },
   "dpf": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-11-16",
    "fonte": "Tesouro Nacional (Tesouro Transparente/CKAN)",
    "ativo": true,
    "ultimo_erro": null,
    "ultima_ref": "2026-09-01",
-   "atrasado": false,
-   "status": "verde"
+   "atrasado": true,
+   "status": "amarelo"
   },
   "sm_cestas": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-11-16",
    "fonte": "Calculado: BCB SGS 1619 / DIEESE cesta SP",
    "ativo": true,
@@ -288,7 +288,7 @@
   },
   "arrecadacao": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-11-30",
    "fonte": "Tesouro Nacional (Resultado do Tesouro Nacional)",
    "ativo": true,
@@ -299,7 +299,7 @@
   },
   "desmat_deter": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
    "ultimo_dado_novo": "2026-11-16",
    "fonte": "INPE (DETER, TerraBrasilis)",
    "ativo": true,
@@ -310,50 +310,47 @@
   },
   "ibovespa": {
    "falhas_consecutivas": 0,
-   "ultima_coleta_ok": "2026-11-30",
-   "ultimo_dado_novo": "2026-11-30",
+   "ultima_coleta_ok": "2026-12-07",
+   "ultimo_dado_novo": "2026-12-07",
    "fonte": "B3 (Estatísticas de Índices)",
    "ativo": true,
    "ultimo_erro": null,
-   "ultima_ref": "2026-11-30",
+   "ultima_ref": "2026-12-07",
    "atrasado": false,
    "status": "verde"
   },
   "gasolina": {
-   "falhas_consecutivas": 1,
-   "ultima_coleta_ok": "2026-11-23",
-   "ultimo_dado_novo": "2026-11-23",
+   "falhas_consecutivas": 0,
+   "ultima_coleta_ok": "2026-12-07",
+   "ultimo_dado_novo": "2026-12-07",
    "fonte": "ANP (Levantamento de Preços de Combustíveis)",
    "ativo": true,
-   "ultimo_erro": "HTTP 404 em https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/semanal-brasil-desde-2013.xlsx",
-   "ultima_ref": "2026-11-21",
+   "ultimo_erro": null,
+   "ultima_ref": "2026-12-05",
    "atrasado": false,
-   "status": "amarelo",
-   "sugestao": "Instabilidade ou bloqueio na fonte. Se persistir, testar a URL manualmente e verificar mudança de endpoint."
+   "status": "verde"
   },
   "etanol": {
-   "falhas_consecutivas": 1,
-   "ultima_coleta_ok": "2026-11-23",
-   "ultimo_dado_novo": "2026-11-23",
+   "falhas_consecutivas": 0,
+   "ultima_coleta_ok": "2026-12-07",
+   "ultimo_dado_novo": "2026-12-07",
    "fonte": "ANP (Levantamento de Preços de Combustíveis)",
    "ativo": true,
-   "ultimo_erro": "HTTP 404 em https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/semanal-brasil-desde-2013.xlsx",
-   "ultima_ref": "2026-11-21",
+   "ultimo_erro": null,
+   "ultima_ref": "2026-12-05",
    "atrasado": false,
-   "status": "amarelo",
-   "sugestao": "Instabilidade ou bloqueio na fonte. Se persistir, testar a URL manualmente e verificar mudança de endpoint."
+   "status": "verde"
   },
   "diesel": {
-   "falhas_consecutivas": 1,
-   "ultima_coleta_ok": "2026-11-23",
-   "ultimo_dado_novo": "2026-11-23",
+   "falhas_consecutivas": 0,
+   "ultima_coleta_ok": "2026-12-07",
+   "ultimo_dado_novo": "2026-12-07",
    "fonte": "ANP (Levantamento de Preços de Combustíveis)",
    "ativo": true,
-   "ultimo_erro": "HTTP 404 em https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/semanal-brasil-desde-2013.xlsx",
-   "ultima_ref": "2026-11-21",
+   "ultimo_erro": null,
+   "ultima_ref": "2026-12-05",
    "atrasado": false,
-   "status": "amarelo",
-   "sugestao": "Instabilidade ou bloqueio na fonte. Se persistir, testar a URL manualmente e verificar mudança de endpoint."
+   "status": "verde"
   }
  },
  "fontes": {
@@ -361,18 +358,18 @@
   "Banco Central do Brasil (Focus, API Olinda)": "verde",
   "IBGE (SIDRA)": "amarelo",
   "DIEESE/Conab (Pesquisa Nacional da Cesta Básica)": "verde",
-  "Tesouro Nacional (Tesouro Transparente/CKAN)": "verde",
+  "Tesouro Nacional (Tesouro Transparente/CKAN)": "amarelo",
   "Calculado: BCB SGS 1619 / DIEESE cesta SP": "verde",
   "Tesouro Nacional (Resultado do Tesouro Nacional)": "verde",
   "INPE (DETER, TerraBrasilis)": "verde",
   "B3 (Estatísticas de Índices)": "verde",
-  "ANP (Levantamento de Preços de Combustíveis)": "amarelo"
+  "ANP (Levantamento de Preços de Combustíveis)": "verde"
  },
  "integridade": [],
  "status_geral": "amarelo",
- "atualizado": "2026-11-30",
+ "atualizado": "2026-12-07",
  "ultima_execucao": {
-  "data": "2026-11-30",
+  "data": "2026-12-07",
   "resultados": {
    "dolar": {
     "status": "ok",
@@ -396,15 +393,15 @@
    },
    "dbgg": {
     "status": "ok",
-    "novos": 1
+    "novos": 0
    },
    "dlsp": {
     "status": "ok",
-    "novos": 1
+    "novos": 0
    },
    "primario": {
     "status": "ok",
-    "novos": 1
+    "novos": 0
    },
    "ibcbr": {
     "status": "ok",
@@ -412,7 +409,7 @@
    },
    "salario_min": {
     "status": "ok",
-    "novos": 0
+    "novos": 1
    },
    "focus_ipca": {
     "status": "ok",
@@ -428,11 +425,11 @@
    },
    "desocup": {
     "status": "ok",
-    "novos": 1
+    "novos": 0
    },
    "ocup": {
     "status": "ok",
-    "novos": 1
+    "novos": 0
    },
    "informal": {
     "status": "ok",
@@ -440,11 +437,11 @@
    },
    "renda_real": {
     "status": "ok",
-    "novos": 1
+    "novos": 0
    },
    "pib_tri": {
     "status": "ok",
-    "novos": 0
+    "novos": 1
    },
    "gini": {
     "status": "ok",
@@ -468,7 +465,7 @@
    },
    "caged": {
     "status": "ok",
-    "novos": 1
+    "novos": 0
    },
    "dpf": {
     "status": "ok",
@@ -476,7 +473,7 @@
    },
    "arrecadacao": {
     "status": "ok",
-    "novos": 3
+    "novos": 0
    },
    "desmat_deter": {
     "status": "ok",
@@ -487,22 +484,16 @@
     "novos": 5
    },
    "gasolina": {
-    "status": "erro",
-    "novos": 0,
-    "erro": "HTTP 404 em https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/semanal-brasil-desde-2013.xlsx",
-    "tipo": "rede"
+    "status": "ok",
+    "novos": 2
    },
    "etanol": {
-    "status": "erro",
-    "novos": 0,
-    "erro": "HTTP 404 em https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/semanal-brasil-desde-2013.xlsx",
-    "tipo": "rede"
+    "status": "ok",
+    "novos": 2
    },
    "diesel": {
-    "status": "erro",
-    "novos": 0,
-    "erro": "HTTP 404 em https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/semanal-brasil-desde-2013.xlsx",
-    "tipo": "rede"
+    "status": "ok",
+    "novos": 2
    },
    "sm_cestas": {
     "status": "ok",
